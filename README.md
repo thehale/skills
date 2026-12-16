@@ -23,6 +23,7 @@ of writing high quality, aesthetically pleasing code and documentation.
 
 General Purpose:
 
+- `brainstorm`: weigh many options, some wacky, before choosing one.
 - `commit`: write clear commit messages for humans.
 - `git-gardening`: organize a branch's commit history into a clear narrative.
 - `refine`: takes code from "make it work" to "make it right".
